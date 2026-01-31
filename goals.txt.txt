@@ -1,0 +1,4 @@
+- I learned about how to install and use Git and GitHub and The difference between them
+- I learned how to make Repository
+
+- I learned how to upload a project on GitHub
